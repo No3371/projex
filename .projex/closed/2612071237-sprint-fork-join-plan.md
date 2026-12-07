@@ -1,10 +1,11 @@
 # Sprint Fork/Join — Parallel Child Sprints
 
-> **Status:** Ready
+> **Status:** Complete
 > **Author:** Agent (plan-projex)
 > **Parent:** User
 > **Source:** Direct request
-> **Related Projex:** None
+> **Related Projex:** 2612071258-sprint-fork-join-patch.md
+> Partial Execution: all steps (1–5) completed via 2612071258-sprint-fork-join-patch.md
 > **Worktree:** No
 
 ---
@@ -97,7 +98,7 @@ Scripts: `projex-worktree` places worktree at `<repo-root>/.projexwt/<last-branc
 
 Five steps, all on `sprint-projex.md` except Step 5. Step 2 adds the new section; Steps 1, 3, 4 hook existing sections into it. Every edit below is an exact `old → new` replacement.
 
-### Step 1: Core Contract, intro, Step Rules — one outcome, not one objective
+### [PATCHED] Step 1: Core Contract, intro, Step Rules — one outcome, not one objective
 
 **Objective:** Relax "one objective" to "one derive outcome"; keep linear behavior intact when fork is off.
 **Confidence:** High
@@ -156,7 +157,7 @@ Step Rules, first bullet:
 
 ---
 
-### Step 2: New section `## Fork & Converge`
+### [PATCHED] Step 2: New section `## Fork & Converge`
 
 Verify-Projex: Encouraged
 
@@ -276,7 +277,7 @@ Then absorb (§ Iteration Loop C).
 
 ---
 
-### Step 3: Sprint Nav, Invocation, Setup header, Resume
+### [PATCHED] Step 3: Sprint Nav, Invocation, Setup header, Resume
 
 Do-Projex: Encouraged
 
@@ -369,7 +370,7 @@ A nav carrying `Fork Of` is a child: adopting it runs the child deltas (§ Fork 
 
 ---
 
-### Step 4: Iteration Loop, Stop Signals, Finalize, Inherited, Output
+### [PATCHED] Step 4: Iteration Loop, Stop Signals, Finalize, Inherited, Output
 
 Do-Projex: Encouraged
 
@@ -482,7 +483,7 @@ Output — first bullet:
 
 ---
 
-### Step 5: README one-liner
+### [PATCHED] Step 5: README one-liner
 
 Do-Projex: Encouraged
 
